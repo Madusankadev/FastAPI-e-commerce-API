@@ -1,0 +1,24 @@
+# Virtual environments (yours lives inside the project folder: py3.10/)
+py3*/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+report.xml
+
+# Local data and secrets
+*.db
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
