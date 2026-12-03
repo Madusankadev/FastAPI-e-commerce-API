@@ -66,7 +66,7 @@ docs/              # test plan, test cases, bug reports, OpenAPI spec
 
 ## Getting started
 ```bash
-git clone https://github.com/YOUR_USERNAME/fastapi-ecommerce.git
+git clone https://github.com/Madusankadev/FastAPI-e-commerce-API.git
 cd fastapi-ecommerce
 
 python -m venv .venv
